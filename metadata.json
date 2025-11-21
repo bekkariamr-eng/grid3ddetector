@@ -1,0 +1,5 @@
+{
+  "name": "Power Quality Analyzer",
+  "description": "A professional-grade Voltage Sag (Dip) simulation and analysis tool. Visualize three-phase waveforms, phasor diagrams, and RMS analysis in real-time.",
+  "requestFramePermissions": []
+}
